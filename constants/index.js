@@ -139,31 +139,31 @@ const allProducts = [
 	{
 		id: 1,
 		name: "Royal Cashews",
-		image: "/images/drink1.png",
+		image: "/images/1.png",
 		title: "Naturally Creamy, Rich in Taste",
 		description:
 			"Made with premium-quality cashews, carefully sourced and hygienically packed, Royal Cashews are rich in taste and nutrition. Enjoy them raw, lightly roasted, or seasoned to your liking — a perfect everyday indulgence with natural goodness.",
 	},
 	{
 		id: 2,
-		name: "Golden Raisins",
-		image: "/images/drink2.png",
-		title: "Purely Sweet & Timeless",
-		description:
-			"Golden Raisins are a timeless favorite, perfectly balancing natural sweetness, soft texture, and rich flavor. Enjoyed straight from the pack or added to dishes — they’re always fresh, wholesome, and satisfying.",
-	},
-	{
-		id: 3,
 		name: "Premium Almonds",
-		image: "/images/drink3.png",
+		image: "/images/2.png",
 		title: "Naturally Crunchy, Rich in Nutrition",
 		description:
 			"Made with carefully selected almonds, Premium Almonds are naturally rich, crunchy, and full of character. Enjoy them raw, roasted, or soaked — a perfect healthy choice for everyday nutrition and mindful snacking.",
 	},
 	{
+		id: 3,
+		name: "Golden Raisins",
+		image: "/images/3.png",
+		title: "Purely Sweet & Timeless",
+		description:
+			"Golden Raisins are a timeless favorite, perfectly balancing natural sweetness, soft texture, and rich flavor. Enjoyed straight from the pack or added to dishes — they’re always fresh, wholesome, and satisfying.",
+	},
+	{
 		id: 4,
 		name: "Royal Pistachios",
-		image: "/images/drink4.png",
+		image: "/images/4.png",
 		title: "Crafted With Care, Packed With Love",
 		description:
 			"Each pack is prepared with premium-quality pistachios and a passion for perfect freshness, whether you’re celebrating a moment or simply enjoying a healthy indulgence.",

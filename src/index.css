@@ -144,7 +144,7 @@ body {
     }
 
     video {
-        @apply w-full md:h-[80%] h-1/2 absolute bottom-0 left-0 md:object-contain object-bottom object-cover;
+        @apply w-full md:h-[80%] h-1/2 absolute bottom-0 left-0 md:object-cover object-bottom object-cover;
     }
 
     #products {
@@ -305,7 +305,7 @@ body {
         }
 
         .content {
-            @apply flex flex-col justify-between items-center container mx-auto relative;
+            @apply flex flex-col justify-between items-center container mx-auto relative px-5;
 
             .arrows {
                 @apply flex items-center justify-between w-full absolute;
@@ -332,7 +332,7 @@ body {
             @apply flex max-md:flex-col gap-10 md:items-center justify-between w-full lg:absolute bottom-0;
 
             .info {
-                @apply space-y-4 lg:translate-y-20;
+                @apply space-y-4 lg:translate-y-20 ps-5;
 
                 #title {
                     @apply font-modern-negra md:text-6xl text-3xl text-yellow max-w-40;

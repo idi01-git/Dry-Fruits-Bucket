@@ -58,7 +58,7 @@ const Hero = () => {
 				trigger: "video",
 				start: startValue,
 				end: endValue,
-				scrub: true,
+				scrub: 2,
 				pin: true,
 			},
 		});
@@ -116,7 +116,7 @@ const Hero = () => {
 					muted
 					playsInline
 					preload="auto"
-					src="/videos/output.mp4"
+					src="/videos/input2.mp4"
 				/>
 			</div>
 		</>
