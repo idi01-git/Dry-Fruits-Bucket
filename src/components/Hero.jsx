@@ -58,16 +58,22 @@ const Hero = () => {
 				trigger: "video",
 				start: startValue,
 				end: endValue,
-				scrub: 2,
+				scrub: 1,
 				pin: true,
 			},
 		});
 
-		videoRef.current.onloadedmetadata = () => {
-			tl.to(videoRef.current, {
-				currentTime: videoRef.current.duration,
-			});
-		};
+		// const setVideoTime = () => {
+		// 	tl.to(videoRef.current, {
+		// 		currentTime: videoRef.current.duration,
+		// 	});
+		// };
+
+		// if (videoRef.current.readyState >= 1) {
+		// 	setVideoTime();
+		// } else {
+		// 	videoRef.current.onloadedmetadata = setVideoTime;
+		// }
 	}, []);
 
 	return (
@@ -110,7 +116,7 @@ const Hero = () => {
 				</div>
 			</section>
 
-			<div className="video absolute inset-0">
+			<div className="video absolute inset-0 hidden md:block">
 				<video
 					ref={videoRef}
 					muted
